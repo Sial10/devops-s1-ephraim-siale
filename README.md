@@ -30,7 +30,7 @@ Pour récupérer le projet :
 
 ```bash
 
-git clone <URL\_DU\_DEPOT>
+git clone https://github.com/Sial10/devops-s1-ephraim-siale.git
 
 ```
 
