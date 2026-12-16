@@ -64,7 +64,7 @@ git log --oneline --graph --all --decorate
 
 \## Contributeurs
 
-
+Test du déclenchement automatique Jenkins avec Poll SCM - Semaine 2.
 
 \- Ephraim Siale
 
