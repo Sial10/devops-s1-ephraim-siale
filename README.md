@@ -60,11 +60,9 @@ git log --oneline --graph --all --decorate
 
 \- `preuves/` : captures d'écran attestant des différentes étapes.
 
-
+\- Test du déclenchement automatique Jenkins avec Poll SCM - Semaine 2.
 
 \## Contributeurs
-
-Test du déclenchement automatique Jenkins avec Poll SCM - Semaine 2.
 
 \- Ephraim Siale
 
